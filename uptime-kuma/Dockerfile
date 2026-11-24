@@ -13,7 +13,7 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Setup base
 ARG UPTIME_KUMA_VERSION="2.5.12"
-ARG CLOUDFLARED_VERSION="2026.11.1"
+ARG CLOUDFLARED_VERSION="2026.11.2"
 ARG BUILD_ARCH=amd64
 # hadolint ignore=DL3003,DL3042
 RUN \
@@ -25,7 +25,7 @@ RUN \
         iputils=20250605-r2 \
         nodejs=24.22.3-r0 \
         npm=11.12.1-r0 \
-        python3=3.14.10-r1 \
+        python3=3.14.10-r2 \
         setpriv=2.42.3-r1 \
     \
     && mkdir -p /opt/uptime-kuma \
