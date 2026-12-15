@@ -33,7 +33,7 @@ for HOSTNAME in "${SERVER_HOSTNAMES[@]}"; do
     bashio::log.info "Copying certificates into the container for server: $HOSTNAME"
     # Copy or Symlink the files from the secure Home Assistant /ssl share
     if [ -f "/ssl/uptime_kuma/$HOSTNAME/cert.pem" ]; then
-        cp -r "/ssl/uptime_kuma/$HOSTNAME" "$DOCKER_TLS_DIR_PATH/"
+        cp -R "/ssl/uptime_kuma/$HOSTNAME" "$DOCKER_TLS_DIR_PATH/"
         ls -al "$DOCKER_TLS_DIR_PATH/$HOSTNAME"
         bashio::log.info "Certificates successfully injected at runtime for host $HOSTNAME"
     else
