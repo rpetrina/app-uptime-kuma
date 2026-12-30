@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.0.0
+ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.0.1
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
@@ -12,7 +12,7 @@ COPY requirements.txt /opt/
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Setup base
-ARG UPTIME_KUMA_VERSION="2.5.13"
+ARG UPTIME_KUMA_VERSION="2.5.14"
 ARG CLOUDFLARED_VERSION="2026.12.2"
 ARG BUILD_ARCH=amd64
 # hadolint ignore=DL3003,DL3042
