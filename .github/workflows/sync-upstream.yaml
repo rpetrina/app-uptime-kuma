@@ -13,7 +13,7 @@ jobs:
       packages: write
     steps:
       - name: 📂 Checkout Your Forked Code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v6.1.0
         with:
           fetch-depth: 0 # Pull full history to perform a proper git merge
           token: ${{ secrets.UPDATER_TOKEN }}
